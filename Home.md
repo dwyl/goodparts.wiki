@@ -4,11 +4,11 @@ The information about these rules can be found at: http://eslint.org/docs/rules/
 
 ### Possible Errors
 
-[no-cond-assign](http://eslint.org/docs/rules/no-cond-assign)
+[no-cond-assign](https://github.com/dwyl/goodparts/issues/15)
 
-no-console
+[no-console](https://github.com/dwyl/goodparts/issues/16)
 
-no-constant-condition
+[no-constant-condition](https://github.com/dwyl/goodparts/issues/18)
 
 no-control-regex
 
