@@ -10,403 +10,401 @@ The information about these rules can be found at: http://eslint.org/docs/rules/
 
 [no-constant-condition](https://github.com/dwyl/goodparts/issues/18)
 
-no-control-regex
+[no-control-regex](https://api.github.com/repos/dwyl/goodparts/issues/21)
 
-no-debugger
+[no-debugger](https://api.github.com/repos/dwyl/goodparts/issues/23)
 
-no-dupe-args
+[no-dupe-args](https://api.github.com/repos/dwyl/goodparts/issues/22)
 
-no-dupe-keys
+[no-dupe-keys](https://api.github.com/repos/dwyl/goodparts/issues/24)
 
-no-duplicate-case
+[no-duplicate-case](https://api.github.com/repos/dwyl/goodparts/issues/25)
 
-no-empty-character-class
+[no-empty-character-class](https://api.github.com/repos/dwyl/goodparts/issues/26)
 
-no-empty
+[no-empty](https://api.github.com/repos/dwyl/goodparts/issues/28)
 
-no-ex-assign
+[no-ex-assign](https://api.github.com/repos/dwyl/goodparts/issues/29)
 
-no-extra-boolean-cast
+[no-extra-boolean-cast](https://api.github.com/repos/dwyl/goodparts/issues/30)
 
-no-extra-parens
+[no-extra-parens](https://api.github.com/repos/dwyl/goodparts/issues/31)
 
-no-extra-semi
+[no-extra-semi](https://api.github.com/repos/dwyl/goodparts/issues/33)
 
-no-func-assign
+[no-func-assign](https://api.github.com/repos/dwyl/goodparts/issues/35)
 
-no-inner-declarations
+[no-inner-declarations](https://api.github.com/repos/dwyl/goodparts/issues/40)
 
-no-invalid-regexp
+[no-invalid-regexp](https://api.github.com/repos/dwyl/goodparts/issues/41)
 
-no-irregular-whitespace
+[no-irregular-whitespace](https://api.github.com/repos/dwyl/goodparts/issues/45)
 
-no-obj-calls
+[no-obj-calls](https://api.github.com/repos/dwyl/goodparts/issues/42)
 
-no-prototype-builtins
+[no-prototype-builtins](https://api.github.com/repos/dwyl/goodparts/issues/43)
 
-no-regex-spaces
+[no-regex-spaces](https://api.github.com/repos/dwyl/goodparts/issues/242)
 
-no-sparse-arrays
+[no-sparse-arrays](https://api.github.com/repos/dwyl/goodparts/issues/44)
 
-no-template-curly-in-string
+[no-template-curly-in-string](https://api.github.com/repos/dwyl/goodparts/issues/241)
 
-no-unexpected-multiline
+[no-unexpected-multiline](https://api.github.com/repos/dwyl/goodparts/issues/46)
 
-no-unreachable
+[no-unreachable](https://api.github.com/repos/dwyl/goodparts/issues/240)
 
-no-unsafe-finally
+[no-unsafe-finally](https://api.github.com/repos/dwyl/goodparts/issues/47)
 
-no-unsafe-negation
+[no-unsafe-negation](https://api.github.com/repos/dwyl/goodparts/issues/239)
 
-use-isnan
+[use-isnan](https://api.github.com/repos/dwyl/goodparts/issues/48)
 
-valid-jsdoc
+[valid-jsdoc](https://api.github.com/repos/dwyl/goodparts/issues/56)
 
-valid-typeof
+[valid-typeof](https://api.github.com/repos/dwyl/goodparts/issues/52)
 
 ### Best Practices
 
-accessor-pairs
+[accessor-pairs](https://api.github.com/repos/dwyl/goodparts/issues/59)
 
-array-callback-return
+[array-callback-return](https://api.github.com/repos/dwyl/goodparts/issues/57)
 
-block-scoped-var
+[block-scoped-var](https://api.github.com/repos/dwyl/goodparts/issues/61)
 
-class-methods-use-this
+[class-methods-use-this](https://api.github.com/repos/dwyl/goodparts/issues/58)
 
-complexity
+[complexity](https://api.github.com/repos/dwyl/goodparts/issues/63)
 
-consistent-return
+[consistent-return](https://api.github.com/repos/dwyl/goodparts/issues/60)
 
-curly
+[curly](https://api.github.com/repos/dwyl/goodparts/issues/65)
 
-default-case
+[default-case](https://api.github.com/repos/dwyl/goodparts/issues/62)
 
-dot-location
+[dot-location](https://api.github.com/repos/dwyl/goodparts/issues/68)
 
-dot-notation
+[dot-notation](https://api.github.com/repos/dwyl/goodparts/issues/64)
 
-eqeqeq
+[eqeqeq](https://api.github.com/repos/dwyl/goodparts/issues/71)
 
-guard-for-in
+[guard-for-in](https://api.github.com/repos/dwyl/goodparts/issues/67)
 
-no-alert
+[no-alert](https://api.github.com/repos/dwyl/goodparts/issues/72)
 
-no-caller
+[no-caller](https://api.github.com/repos/dwyl/goodparts/issues/66)
 
-no-case-declarations
+[no-case-declarations](https://api.github.com/repos/dwyl/goodparts/issues/74)
 
-no-div-regex
+[no-div-regex](https://api.github.com/repos/dwyl/goodparts/issues/69)
 
-no-else-return
+[no-else-return](https://api.github.com/repos/dwyl/goodparts/issues/87)
 
-no-empty-function
+[no-empty-function](https://api.github.com/repos/dwyl/goodparts/issues/70)
 
-no-empty-pattern
+[no-empty-pattern](https://api.github.com/repos/dwyl/goodparts/issues/88)
 
-no-eq-null
+[no-eq-null](https://api.github.com/repos/dwyl/goodparts/issues/75)
 
-no-eval
+[no-eval](https://api.github.com/repos/dwyl/goodparts/issues/89)
 
-no-extend-native
+[no-extend-native](https://api.github.com/repos/dwyl/goodparts/issues/77)
 
-no-extra-bind
+[no-extra-bind](https://api.github.com/repos/dwyl/goodparts/issues/90)
 
-no-extra-label
+[no-extra-label](https://api.github.com/repos/dwyl/goodparts/issues/80)
 
-no-fallthrough
+[no-fallthrough](https://api.github.com/repos/dwyl/goodparts/issues/95)
 
-no-floating-decimal
+[no-floating-decimal](https://api.github.com/repos/dwyl/goodparts/issues/81)
 
-no-global-assign
+[no-global-assign](https://api.github.com/repos/dwyl/goodparts/issues/97)
 
-no-implicit-coercion
+[no-implicit-coercion](https://api.github.com/repos/dwyl/goodparts/issues/82)
 
-no-implicit-globals
+[no-implicit-globals](https://api.github.com/repos/dwyl/goodparts/issues/110)
 
-no-implied-eval
+[no-implied-eval](https://api.github.com/repos/dwyl/goodparts/issues/83)
 
-no-invalid-this
+[no-invalid-this](https://api.github.com/repos/dwyl/goodparts/issues/115)
 
-no-iterator
+[no-iterator](https://api.github.com/repos/dwyl/goodparts/issues/84)
 
-no-labels
+[no-labels](https://api.github.com/repos/dwyl/goodparts/issues/120)
 
-no-lone-blocks
+[no-lone-blocks](https://api.github.com/repos/dwyl/goodparts/issues/91)
 
-no-loop-func
+[no-loop-func](https://api.github.com/repos/dwyl/goodparts/issues/125)
 
-no-magic-numbers
+[no-magic-numbers](https://api.github.com/repos/dwyl/goodparts/issues/92)
 
-no-multi-spaces
+[no-multi-spaces](https://api.github.com/repos/dwyl/goodparts/issues/130)
 
-no-multi-str
+[no-multi-str](https://api.github.com/repos/dwyl/goodparts/issues/93)
 
-no-new-func
+[no-new-func](https://api.github.com/repos/dwyl/goodparts/issues/131)
 
-no-new-wrappers
+[no-new-wrappers](https://api.github.com/repos/dwyl/goodparts/issues/94)
 
-no-new
+[no-new](https://api.github.com/repos/dwyl/goodparts/issues/133)
 
-no-octal-escape
+[no-octal-escape](https://api.github.com/repos/dwyl/goodparts/issues/96)
 
-no-octal
+[no-octal](https://api.github.com/repos/dwyl/goodparts/issues/137)
 
-no-param-reassign
+[no-param-reassign](https://api.github.com/repos/dwyl/goodparts/issues/98)
 
-no-proto
+[no-proto](https://api.github.com/repos/dwyl/goodparts/issues/142)
 
-no-redeclare
+[no-redeclare](https://api.github.com/repos/dwyl/goodparts/issues/99)
 
-no-restricted-properties
+[no-restricted-properties](https://api.github.com/repos/dwyl/goodparts/issues/143)
 
-no-return-assign
+[no-return-assign](https://api.github.com/repos/dwyl/goodparts/issues/147)
 
-no-script-url
+[no-script-url](https://api.github.com/repos/dwyl/goodparts/issues/105)
 
-no-self-assign
+[no-self-assign](https://api.github.com/repos/dwyl/goodparts/issues/159)
 
-no-self-compare
+[no-self-compare](https://api.github.com/repos/dwyl/goodparts/issues/106)
 
-no-sequences
+[no-sequences](https://api.github.com/repos/dwyl/goodparts/issues/163)
 
-no-throw-literal
+[no-throw-literal](https://api.github.com/repos/dwyl/goodparts/issues/108)
 
-no-unmodified-loop-condition
+[no-unmodified-loop-condition](https://api.github.com/repos/dwyl/goodparts/issues/178)
 
-no-unused-expressions
+[no-unused-expressions](https://api.github.com/repos/dwyl/goodparts/issues/113)
 
-no-unused-labels
+[no-unused-labels](https://api.github.com/repos/dwyl/goodparts/issues/167)
 
-no-useless-call
+[no-useless-call](https://api.github.com/repos/dwyl/goodparts/issues/114)
 
-no-useless-concat
+[no-useless-concat](https://api.github.com/repos/dwyl/goodparts/issues/172)
 
-no-useless-escape
+[no-useless-escape](https://api.github.com/repos/dwyl/goodparts/issues/116)
 
-no-void
+[no-void](https://api.github.com/repos/dwyl/goodparts/issues/179)
 
-no-warning-comments
+[no-warning-comments](https://api.github.com/repos/dwyl/goodparts/issues/117)
 
-no-with
+[no-with](https://api.github.com/repos/dwyl/goodparts/issues/181)
 
-radix
+[radix](https://api.github.com/repos/dwyl/goodparts/issues/118)
 
-vars-on-top
+[vars-on-top](https://api.github.com/repos/dwyl/goodparts/issues/182)
 
-wrap-iife
+[wrap-iife](https://api.github.com/repos/dwyl/goodparts/issues/124)
 
-yoda
+[yoda](https://api.github.com/repos/dwyl/goodparts/issues/183)
 
 ### Strict Mode
 
-strict
+[strict](https://api.github.com/repos/dwyl/goodparts/issues/128)
 
 ### Variables
 
-init-declarations
+[init-declarations](https://api.github.com/repos/dwyl/goodparts/issues/146)
 
-no-catch-shadow
+[no-catch-shadow](https://api.github.com/repos/dwyl/goodparts/issues/138)
 
-no-delete-var
+[no-delete-var](https://api.github.com/repos/dwyl/goodparts/issues/140)
 
-no-label-var
+[no-label-var](https://api.github.com/repos/dwyl/goodparts/issues/141)
 
-no-restricted-globals
+[no-restricted-globals](https://api.github.com/repos/dwyl/goodparts/issues/154)
 
-no-shadow-restricted-names
+[no-shadow-restricted-names](https://api.github.com/repos/dwyl/goodparts/issues/150)
 
-no-shadow
+[no-shadow](https://api.github.com/repos/dwyl/goodparts/issues/156)
 
-no-undef-init
+[no-undef-init](https://api.github.com/repos/dwyl/goodparts/issues/151)
 
-no-undef
+[no-undef](https://api.github.com/repos/dwyl/goodparts/issues/157)
 
-no-undefined
+[no-undefined](https://api.github.com/repos/dwyl/goodparts/issues/152)
 
-no-unused-vars
+[no-unused-vars](https://api.github.com/repos/dwyl/goodparts/issues/158)
 
-no-use-before-define
-
+[no-use-before-define](https://api.github.com/repos/dwyl/goodparts/issues/153)
 
 ### Node.js and CommonJS
 
-callback-return
+[callback-return](https://api.github.com/repos/dwyl/goodparts/issues/112)
 
-global-require
+[global-require](https://api.github.com/repos/dwyl/goodparts/issues/119)
 
-handle-callback-err
+[handle-callback-err](https://api.github.com/repos/dwyl/goodparts/issues/121)
 
-no-mixed-requires
+[no-mixed-requires](https://api.github.com/repos/dwyl/goodparts/issues/126)
 
-no-new-require
+[no-new-require](https://api.github.com/repos/dwyl/goodparts/issues/129)
 
-no-path-concat
+[no-path-concat](https://api.github.com/repos/dwyl/goodparts/issues/132)
 
-no-process-env
+[no-process-env](https://api.github.com/repos/dwyl/goodparts/issues/134)
 
-no-process-exit
+[no-process-exit](https://api.github.com/repos/dwyl/goodparts/issues/136)
 
-no-restricted-modules
+[no-restricted-modules](https://api.github.com/repos/dwyl/goodparts/issues/139)
 
-no-sync
+[no-sync](https://api.github.com/repos/dwyl/goodparts/issues/144)
 
-Stylistic Issues
+[array-bracket-spacing](https://api.github.com/repos/dwyl/goodparts/issues/219)
 
-array-bracket-spacing
+[block-spacing](https://api.github.com/repos/dwyl/goodparts/issues/218)
 
-block-spacing
+[brace-style](https://api.github.com/repos/dwyl/goodparts/issues/217)
 
-brace-style
+[camelcase](https://api.github.com/repos/dwyl/goodparts/issues/216)
 
-camelcase
+[comma-dangle](https://api.github.com/repos/dwyl/goodparts/issues/213)
 
-comma-dangle
+[comma-spacing](https://api.github.com/repos/dwyl/goodparts/issues/214)
 
-comma-spacing
+[comma-style](https://api.github.com/repos/dwyl/goodparts/issues/215)
 
-comma-style
+[computed-property-spacing](https://api.github.com/repos/dwyl/goodparts/issues/212)
 
-computed-property-spacing
+[consistent-this](https://api.github.com/repos/dwyl/goodparts/issues/211)
 
-consistent-this
+[eol-last](https://api.github.com/repos/dwyl/goodparts/issues/210)
 
-eol-last
+[func-call-spacing](https://api.github.com/repos/dwyl/goodparts/issues/209)
 
-func-call-spacing
+[func-names](https://api.github.com/repos/dwyl/goodparts/issues/208)
 
-func-names
+[func-style](https://api.github.com/repos/dwyl/goodparts/issues/207)
 
-func-style
+[id-blacklist](https://api.github.com/repos/dwyl/goodparts/issues/205)
 
-id-blacklist
+[id-length](https://api.github.com/repos/dwyl/goodparts/issues/204)
 
-id-length
+[id-match](https://api.github.com/repos/dwyl/goodparts/issues/202)
 
-id-match
+[indent](https://api.github.com/repos/dwyl/goodparts/issues/201)
 
-indent
+[jsx-quotes](https://api.github.com/repos/dwyl/goodparts/issues/199)
 
-jsx-quotes
+[key-spacing](https://api.github.com/repos/dwyl/goodparts/issues/198)
 
-key-spacing
+[keyword-spacing](https://api.github.com/repos/dwyl/goodparts/issues/197)
 
-keyword-spacing
+[line-comment-position](https://api.github.com/repos/dwyl/goodparts/issues/196)
 
-line-comment-position
+[linebreak-style](https://api.github.com/repos/dwyl/goodparts/issues/195)
 
-linebreak-style
+[lines-around-comment](https://api.github.com/repos/dwyl/goodparts/issues/194)
 
-lines-around-comment
+[lines-around-directive](https://api.github.com/repos/dwyl/goodparts/issues/193)
 
-lines-around-directive
+[max-depth](https://api.github.com/repos/dwyl/goodparts/issues/187)
 
-max-depth
+[max-len](https://api.github.com/repos/dwyl/goodparts/issues/186)
 
-max-len
+[max-lines](https://api.github.com/repos/dwyl/goodparts/issues/185)
 
-max-lines
+[max-nested-callbacks](https://api.github.com/repos/dwyl/goodparts/issues/184)
 
-max-nested-callbacks
+[max-params](https://api.github.com/repos/dwyl/goodparts/issues/177)
 
-max-params
+[max-statements-per-line](https://api.github.com/repos/dwyl/goodparts/issues/176)
 
-max-statements-per-line
+[max-statements](https://api.github.com/repos/dwyl/goodparts/issues/175)
 
-max-statements
+[multiline-ternary](https://api.github.com/repos/dwyl/goodparts/issues/174)
 
-multiline-ternary
+[new-cap](https://api.github.com/repos/dwyl/goodparts/issues/173)
 
-new-cap
+[new-parens](https://api.github.com/repos/dwyl/goodparts/issues/171)
 
-new-parens
+[newline-after-var](https://api.github.com/repos/dwyl/goodparts/issues/170)
 
-newline-after-var
+[newline-before-return](https://api.github.com/repos/dwyl/goodparts/issues/169)
 
-newline-before-return
+[newline-per-chained-call](https://api.github.com/repos/dwyl/goodparts/issues/168)
 
-newline-per-chained-call
+[no-array-constructor](https://api.github.com/repos/dwyl/goodparts/issues/165)
 
-no-array-constructor
+[no-bitwise](https://api.github.com/repos/dwyl/goodparts/issues/164)
 
-no-bitwise
+[no-continue](https://api.github.com/repos/dwyl/goodparts/issues/162)
 
-no-continue
+[no-inline-comments](https://api.github.com/repos/dwyl/goodparts/issues/161)
 
-no-inline-comments
+[no-lonely-if](https://api.github.com/repos/dwyl/goodparts/issues/160)
 
-no-lonely-if
+[no-mixed-operators](https://api.github.com/repos/dwyl/goodparts/issues/155)
 
-no-mixed-operators
+[no-mixed-spaces-and-tabs](https://api.github.com/repos/dwyl/goodparts/issues/149)
 
-no-mixed-spaces-and-tabs
+[no-multiple-empty-lines](https://api.github.com/repos/dwyl/goodparts/issues/148)
 
-no-multiple-empty-lines
+[no-negated-condition](https://api.github.com/repos/dwyl/goodparts/issues/145)
 
-no-negated-condition
+[no-nested-ternary](https://api.github.com/repos/dwyl/goodparts/issues/127)
 
-no-nested-ternary
+[no-new-object](https://api.github.com/repos/dwyl/goodparts/issues/123)
 
-no-new-object
+[no-plusplus](https://api.github.com/repos/dwyl/goodparts/issues/122)
 
-no-plusplus
+[no-restricted-syntax](https://api.github.com/repos/dwyl/goodparts/issues/111)
 
-no-restricted-syntax
+[no-tabs](https://api.github.com/repos/dwyl/goodparts/issues/109)
 
-no-tabs
+[no-ternary](https://api.github.com/repos/dwyl/goodparts/issues/107)
 
-no-ternary
+[no-trailing-spaces](https://api.github.com/repos/dwyl/goodparts/issues/104)
 
-no-trailing-spaces
+[no-underscore-dangle](https://api.github.com/repos/dwyl/goodparts/issues/103)
 
-no-underscore-dangle
+[no-unneeded-ternary](https://api.github.com/repos/dwyl/goodparts/issues/102)
 
-no-unneeded-ternary
+[no-whitespace-before-property](https://api.github.com/repos/dwyl/goodparts/issues/101)
 
-no-whitespace-before-property
+[object-curly-newline](https://api.github.com/repos/dwyl/goodparts/issues/100)
 
-object-curly-newline
+[object-curly-spacing](https://api.github.com/repos/dwyl/goodparts/issues/86)
 
-object-curly-spacing
+[object-property-newline](https://api.github.com/repos/dwyl/goodparts/issues/85)
 
-object-property-newline
+[one-var-declaration-per-line](https://api.github.com/repos/dwyl/goodparts/issues/79)
 
-one-var-declaration-per-line
+[one-var](https://api.github.com/repos/dwyl/goodparts/issues/78)
 
-one-var
+[operator-assignment](https://api.github.com/repos/dwyl/goodparts/issues/76)
 
-operator-assignment
+[operator-linebreak](https://api.github.com/repos/dwyl/goodparts/issues/73)
 
-operator-linebreak
+[padded-blocks](https://api.github.com/repos/dwyl/goodparts/issues/55)
 
-padded-blocks
+[quote-props](https://api.github.com/repos/dwyl/goodparts/issues/54)
 
-quote-props
+[quotes](https://api.github.com/repos/dwyl/goodparts/issues/53)
 
-quotes
+[require-jsdoc](https://api.github.com/repos/dwyl/goodparts/issues/51)
 
-require-jsdoc
+[semi-spacing](https://api.github.com/repos/dwyl/goodparts/issues/50)
 
-semi-spacing
+[semi](https://api.github.com/repos/dwyl/goodparts/issues/49)
 
-semi
+[sort-keys](https://api.github.com/repos/dwyl/goodparts/issues/39)
 
-sort-keys
+[sort-vars](https://api.github.com/repos/dwyl/goodparts/issues/38)
 
-sort-vars
+[space-before-blocks](https://api.github.com/repos/dwyl/goodparts/issues/37)
 
-space-before-blocks
+[space-before-function-paren](https://api.github.com/repos/dwyl/goodparts/issues/36)
 
-space-before-function-paren
+[space-in-parens](https://api.github.com/repos/dwyl/goodparts/issues/34)
 
-space-in-parens
+[space-infix-ops](https://api.github.com/repos/dwyl/goodparts/issues/32)
 
-space-infix-ops
+[space-unary-ops](https://api.github.com/repos/dwyl/goodparts/issues/27)
 
-space-unary-ops
+[spaced-comment](https://api.github.com/repos/dwyl/goodparts/issues/20)
 
-spaced-comment
+[unicode-bom](https://api.github.com/repos/dwyl/goodparts/issues/19)
 
-unicode-bom
+[wrap-regex](https://api.github.com/repos/dwyl/goodparts/issues/17)
 
-wrap-regex
